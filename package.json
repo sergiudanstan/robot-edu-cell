@@ -1,6 +1,6 @@
 {
   "name": "robot-edu-cell",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Browser digital twin of a FANUC LR Mate 200iD/4S educational pick-and-place cell",
   "license": "MIT",
