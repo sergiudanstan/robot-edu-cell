@@ -45,7 +45,7 @@ await play.click();
 if (await play.getAttribute("aria-label") !== before) problems.push("play/pause did not restore state");
 await expectPressed('[data-view="top"]', "top view");
 await expectPressed('[data-view="iso"]', "isometric view");
-await expectPressed('[data-panel="io"]', "I/O panel");
+await expectPressed('button[data-panel="io"]', "I/O panel");
 await expectPressed('[data-speed="2"]', "2x playback");
 await expectPressed('[data-speed="1"]', "1x playback");
 await browser.close();
